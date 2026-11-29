@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="gu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saathi - Night checklist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="title">Saathi</h1>
+    <div class="langs" role="group" aria-label="Language">
+      <button id="lang-gu" class="lang on">ગુજરાતી</button>
+      <button id="lang-hi" class="lang">हिन्दी</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="start" class="screen">
+      <p id="intro" class="big"></p>
+      <button id="begin" class="primary"></button>
+    </section>
+
+    <section id="ask" class="screen hidden">
+      <p id="progress" class="small"></p>
+      <p id="question" class="big" aria-live="polite"></p>
+      <p id="heard" class="small"></p>
+      <button id="mic" class="primary"></button>
+      <div class="row">
+        <button id="yes" class="answer yes"></button>
+        <button id="no" class="answer no"></button>
+      </div>
+    </section>
+
+    <section id="wait" class="screen hidden">
+      <p id="waitmsg" class="big"></p>
+      <button id="done" class="primary"></button>
+    </section>
+
+    <section id="end" class="screen hidden">
+      <p id="endmsg" class="big"></p>
+      <ul id="summary"></ul>
+      <a id="share" class="primary link" target="_blank" rel="noopener"></a>
+      <button id="again" class="quiet"></button>
+    </section>
+  </main>
+
+  <a id="sos" class="sos" href="tel:112"></a>
+  <script src="app.js"></script>
+</body>
+</html>
